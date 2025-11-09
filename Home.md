@@ -204,10 +204,127 @@ Atores: Técnico de Manutenção, Operador
 
 ## Diagrama de Classes:
 
+<img width="2324" height="888" alt="image" src="https://github.com/user-attachments/assets/6f098a8f-e814-4948-a7cf-1a90be8c925a" />
 
 
 ## Diagrama de Sequência:
 
+### 1. UC 01 Autenticar Usuário:
+Permite que um usuário acesse a Sala de Comando com seu perfil e permissões.
+Atores: Usuário Master, Operador, Recepcionista, Técnico de Manutenção
+
+<img width="983" height="657" alt="image" src="https://github.com/user-attachments/assets/b13dd2c4-81ff-4561-ad79-48a76a94f81e" />
+
+
+
+### 2. UC 02 Gerenciar Usuários e Perfis
+Criação, edição, desativação de contas e definição de níveis de acesso.
+Atores: Usuário Master
+
+<img width="920" height="883" alt="image" src="https://github.com/user-attachments/assets/5d8f8f0e-f90c-43e5-809b-8352d1a0bca8" />
+
+
+
+### 3. UC 03 Ver Último Login
+Consulta da data/hora do último acesso de cada usuário para controle e segurança.
+Atores: Usuário Master, Operador
+
+<img width="821" height="523" alt="image" src="https://github.com/user-attachments/assets/caef3a1b-457b-4b4c-a7e5-1ed9ac903502" />
+
+
+
+### 4. UC 04 Registrar/Consultar Logs
+Registro automático de ações e consulta/filtragem para auditoria.
+Atores: Usuário Master, Operador
+
+<img width="1186" height="611" alt="image" src="https://github.com/user-attachments/assets/7fe3f757-c16d-4cdf-b01f-3924c3f55dfb" />
+
+
+### 5. UC 05 Configurar Elevadores da Unidade
+Definir quantidade de elevadores por hotel/unidade e parâmetros básicos (ex.: habilitar/desabilitar).
+Atores: Usuário Master, Operador
+
+<img width="1176" height="883" alt="image" src="https://github.com/user-attachments/assets/5b181177-e2ca-4da8-b8dd-ff9061d12815" />
+
+
+
+### 6. UC 06 Configurar Zonas de Andares
+Criar/editar faixas de andares e alocar quais elevadores atendem cada zona.
+Atores: Usuário Master, Operador
+
+<img width="1433" height="1256" alt="image" src="https://github.com/user-attachments/assets/912beb76-a102-4bff-9446-6e526e25f2fa" />
+
+
+
+### 7. UC 07 Configurar Andares VIP
+Definir quais andares são VIP e as políticas de acesso.
+Atores: Usuário Master
+
+
+<img width="1088" height="910" alt="image" src="https://github.com/user-attachments/assets/a679eb58-92bc-4f86-9d71-4887f33d3d82" />
+
+
+### 8. UC 08 Cadastrar Hóspede VIP (Check-in)
+Vincular o hóspede à biometria (face) e permissões para andares VIP.
+Atores: Recepcionista
+
+<img width="1206" height="639" alt="image" src="https://github.com/user-attachments/assets/0e9e1a66-98d7-4784-aa96-e382e8dc4e76" />
+
+
+
+### 9. UC 09 Chamar Elevador com Seleção de Andar (Hall)
+Solicitação de viagem informando diretamente o destino no hall.
+Atores: Passageiro
+
+<img width="1700" height="705" alt="image" src="https://github.com/user-attachments/assets/6e4e1a54-d9ed-4b2b-b2ee-d34f39619485" />
+
+
+
+### 10. UC 10 Validar Acesso VIP no Elevador
+Validação facial para autorizar (ou negar) acesso a andares restritos.
+Atores: Passageiro, Sistemas Externos (Reconhecimento facial)
+
+<img width="1374" height="637" alt="image" src="https://github.com/user-attachments/assets/6f8dc4a2-c772-46b0-b504-4cd419ad4a25" />
+
+
+
+### 11. UC 11 Exibir Telemetria e Indicadores
+Mostrar no elevador o andar atual e próximos; no hall, direção e posição.
+Atores: Operador, Passageiro
+
+<img width="1261" height="559" alt="image" src="https://github.com/user-attachments/assets/1356ba08-e553-4950-b894-10ef127a679c" />
+
+
+
+### 12. UC 12 Tratar Excesso de Carga
+Ao detectar sobrecarga, emitir alerta e impedir movimento até normalizar.
+Atores: Passageiro, Sistemas Externos (Sensores do elevador)
+
+<img width="915" height="769" alt="image" src="https://github.com/user-attachments/assets/7a6e9033-bf46-47bf-9783-1c71adb92a15" />
+
+
+
+### 13. UC 13 Atender Incêndio
+Em alarme de incêndio, deslocar todos os elevadores ao térreo e manter portas abertas.
+Atores: Sistemas Externos (Alarme de incêndio)
+
+<img width="1088" height="523" alt="image" src="https://github.com/user-attachments/assets/e3c33dbd-a811-4737-b034-cf5238a042f5" />
+
+
+
+### 14. UC 14 Atender Emergência Geral
+Em outras emergências, parar no andar mais próximo, desembarcar e imobilizar o elevador.
+Atores: Sistemas Externos (Sensores do elevador), Operador
+
+<img width="1372" height="686" alt="image" src="https://github.com/user-attachments/assets/48a1ca95-23e6-4db0-b1a0-0bd591ec2385" />
+
+
+
+### 15. UC 15 Colocar/Retirar Elevador de Serviço
+Retirar um elevador para manutenção e recolocá-lo em operação quando apto.
+Atores: Técnico de Manutenção, Operador
+
+<img width="1229" height="725" alt="image" src="https://github.com/user-attachments/assets/14b3d4f9-99b8-4901-81bc-257bcc3f3f02" />
 
 
 ## Diagrama de Estados:
