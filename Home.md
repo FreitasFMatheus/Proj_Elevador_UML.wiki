@@ -332,12 +332,13 @@ Atores: Técnico de Manutenção, Operador
 
 
 ## Diagrama de Estados:
-
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1566" height="897" alt="image" src="https://github.com/user-attachments/assets/eb54c299-8b31-4c66-86eb-4fc8b6ace6df" />
 
 
 ## Diagrama de Atividades:
 ### 1. UC 01 Autenticar Usuário:
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2048" height="695" alt="image" src="https://github.com/user-attachments/assets/02ee140d-0231-4103-8f0e-a1b5fd107ec3" />
 
 
@@ -345,6 +346,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 2. UC 02 Gerenciar Usuários e Perfis
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2531" height="786" alt="image" src="https://github.com/user-attachments/assets/394fb951-c6e6-4563-a692-de9a8d3ae824" />
 
 
@@ -352,6 +354,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 3. UC 03 Ver Último Login
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1392" height="671" alt="image" src="https://github.com/user-attachments/assets/cec62d61-6553-4c7e-a474-9a609674b8ba" />
 
 
@@ -359,6 +362,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 4. UC 04 Registrar/Consultar Logs
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1469" height="725" alt="image" src="https://github.com/user-attachments/assets/6c470b10-06ca-4434-b2d4-58f5407a94ee" />
 
 
@@ -366,6 +370,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 5. UC 05 Configurar Elevadores da Unidade
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2609" height="782" alt="image" src="https://github.com/user-attachments/assets/91311c1f-0763-4cde-b800-a9dbde7f59c7" />
 
 
@@ -373,6 +378,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 6. UC 06 Configurar Zonas de Andares
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2431" height="1304" alt="image" src="https://github.com/user-attachments/assets/1ce58919-bb11-4e0a-9556-3d696c16d2be" />
 
 
@@ -380,6 +386,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 7. UC 07 Configurar Andares VIP
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2616" height="915" alt="image" src="https://github.com/user-attachments/assets/2e2c8833-281c-4c9e-9f23-3d6c827d6fbe" />
 
 
@@ -387,6 +394,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 8. UC 08 Cadastrar Hóspede VIP (Check-in)
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1815" height="986" alt="image" src="https://github.com/user-attachments/assets/e294d174-60e3-449e-b45d-b6dfafd05dda" />
 
 
@@ -394,6 +402,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 9. UC 09 Chamar Elevador com Seleção de Andar (Hall)
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2061" height="1262" alt="image" src="https://github.com/user-attachments/assets/6ece78ea-7291-4fba-8a61-81b357790515" />
 
 
@@ -401,6 +410,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 10. UC 10 Validar Acesso VIP no Elevador
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2008" height="809" alt="image" src="https://github.com/user-attachments/assets/cea7b02d-2bb4-4ea3-9d22-8c200f4a4abb" />
 
 
@@ -408,6 +418,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 11. UC 11 Exibir Telemetria e Indicadores
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2019" height="729" alt="image" src="https://github.com/user-attachments/assets/0f59cba6-22e4-49c6-800e-ae701835b582" />
 
 
@@ -415,6 +426,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 12. UC 12 Tratar Excesso de Carga
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1990" height="843" alt="image" src="https://github.com/user-attachments/assets/83bc91ba-9417-4ac8-91f6-24b38c6ca957" />
 
 
@@ -422,6 +434,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 13. UC 13 Atender Incêndio
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2240" height="675" alt="image" src="https://github.com/user-attachments/assets/81656168-e763-4197-9450-c29525b47f8e" />
 
 
@@ -429,6 +442,7 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 14. UC 14 Atender Emergência Geral
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="1616" height="827" alt="image" src="https://github.com/user-attachments/assets/e5ddc2d3-6ae1-4d1f-ae07-9960552fdf3b" />
 
 
@@ -436,10 +450,13 @@ Atores: Técnico de Manutenção, Operador
 
 
 ### 15. UC 15 Colocar/Retirar Elevador de Serviço
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
 <img width="2686" height="815" alt="image" src="https://github.com/user-attachments/assets/ad5219ff-138d-40b4-ad94-8a1f3dab1149" />
 
 
 
 
 ## Diagrama de Componentes:
+*nota: abrir imagem em uma nova guia para melhorar a visibilidade*
+<img width="3041" height="361" alt="image" src="https://github.com/user-attachments/assets/14f8593e-19a5-4480-87d2-ab741ba28f57" />
 
