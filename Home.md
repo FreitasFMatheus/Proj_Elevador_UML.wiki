@@ -203,8 +203,12 @@ Atores: Técnico de Manutenção, Operador
 
 
 ## Diagrama de Classes:
+*interprete as duas metades abaixo como parte da mesma imagem*
 
-<img width="2324" height="888" alt="image" src="https://github.com/user-attachments/assets/6f098a8f-e814-4948-a7cf-1a90be8c925a" />
+### Metade 1:
+<img width="1288" height="715" alt="image" src="https://github.com/user-attachments/assets/aa5f8ccd-933f-4396-b846-012ed89adeb4" />
+### Metade 2:
+<img width="595" height="713" alt="image" src="https://github.com/user-attachments/assets/aa012fd6-6231-4a11-8aaf-3cbd1f0fc3f4" />
 
 
 ## Diagrama de Sequência:
