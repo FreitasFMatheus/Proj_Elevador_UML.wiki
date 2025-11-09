@@ -94,108 +94,108 @@ Este projeto consiste em modelar, em UML, um sistema centralizado de controle de
 
 ### Lista de Casos de Uso:
 
-1. UC 01 Autenticar Usuário:
+#### 1. UC 01 Autenticar Usuário:
 Permite que um usuário acesse a Sala de Comando com seu perfil e permissões.
 Atores: Usuário Master, Operador, Recepcionista, Técnico de Manutenção
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-2. UC 02 Gerenciar Usuários e Perfis
+#### 2. UC 02 Gerenciar Usuários e Perfis
 Criação, edição, desativação de contas e definição de níveis de acesso.
 Atores: Usuário Master
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-3. UC 03 Ver Último Login
+#### 3. UC 03 Ver Último Login
 Consulta da data/hora do último acesso de cada usuário para controle e segurança.
 Atores: Usuário Master, Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-4. UC 04 Registrar/Consultar Logs
+#### 4. UC 04 Registrar/Consultar Logs
 Registro automático de ações e consulta/filtragem para auditoria.
 Atores: Usuário Master, Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-5. UC 05 Configurar Elevadores da Unidade
+#### 5. UC 05 Configurar Elevadores da Unidade
 Definir quantidade de elevadores por hotel/unidade e parâmetros básicos (ex.: habilitar/desabilitar).
 Atores: Usuário Master, Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-6. UC 06 Configurar Zonas de Andares
+#### 6. UC 06 Configurar Zonas de Andares
 Criar/editar faixas de andares e alocar quais elevadores atendem cada zona.
 Atores: Usuário Master, Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-7. UC 07 Configurar Andares VIP
+#### 7. UC 07 Configurar Andares VIP
 Definir quais andares são VIP e as políticas de acesso.
 Atores: Usuário Master
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-8. UC 08 Cadastrar Hóspede VIP (Check-in)
+#### 8. UC 08 Cadastrar Hóspede VIP (Check-in)
 Vincular o hóspede à biometria (face) e permissões para andares VIP.
 Atores: Recepcionista
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-9. UC 09 Chamar Elevador com Seleção de Andar (Hall)
+#### 9. UC 09 Chamar Elevador com Seleção de Andar (Hall)
 Solicitação de viagem informando diretamente o destino no hall.
 Atores: Passageiro
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-10. UC 10 Validar Acesso VIP no Elevador
+#### 10. UC 10 Validar Acesso VIP no Elevador
 Validação facial para autorizar (ou negar) acesso a andares restritos.
 Atores: Passageiro, Sistemas Externos (Reconhecimento facial)
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-11. UC 11 Exibir Telemetria e Indicadores
+#### 11. UC 11 Exibir Telemetria e Indicadores
 Mostrar no elevador o andar atual e próximos; no hall, direção e posição.
 Atores: Operador, Passageiro
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-12. UC 12 Tratar Excesso de Carga
+#### 12. UC 12 Tratar Excesso de Carga
 Ao detectar sobrecarga, emitir alerta e impedir movimento até normalizar.
 Atores: Passageiro, Sistemas Externos (Sensores do elevador)
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-13. UC 13 Atender Incêndio
+#### 13. UC 13 Atender Incêndio
 Em alarme de incêndio, deslocar todos os elevadores ao térreo e manter portas abertas.
 Atores: Sistemas Externos (Alarme de incêndio)
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-14. UC 14 Atender Emergência Geral
+#### 14. UC 14 Atender Emergência Geral
 Em outras emergências, parar no andar mais próximo, desembarcar e imobilizar o elevador.
 Atores: Sistemas Externos (Sensores do elevador), Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
-15. UC 15 Colocar/Retirar Elevador de Serviço
+#### 15. UC 15 Colocar/Retirar Elevador de Serviço
 Retirar um elevador para manutenção e recolocá-lo em operação quando apto.
 Atores: Técnico de Manutenção, Operador
-#### Detalhamento:
+##### Detalhamento:
 
 
 
